@@ -38,10 +38,10 @@
       <p class="lead">An open, multimodal reference of human tissues at subcellular resolution: matched RNA, protein and
         histology on the same tissue, across gut and lymphoid organs and circulating blood, in health and selected disease.</p>
       <div class="stats">
-        <div class="stat"><b>15.9M</b><span>cells profiled</span></div>
-        <div class="stat"><b>150</b><span>donors</span></div>
+        <div class="stat"><b>17.3M</b><span>cells profiled</span></div>
+        <div class="stat"><b>102</b><span>donors</span></div>
         <div class="stat"><b>10</b><span>organs, plus PBMCs</span></div>
-        <div class="stat"><b>12.4M</b><span>cells in data release v1</span></div>
+        <div class="stat"><b>12.4M</b><span>cells in release v1</span></div>
       </div>
       <a class="btn" href="#data">Get the data</a>
       <a class="btn ghost" href="/saha-data-access/gallery/">Browse the gallery</a>
@@ -124,7 +124,7 @@
       <li><time>2023</time>SAHA presented as a plenary talk at the American Society of Human Genetics</li>
       <li><time>2025</time>Spatial Touchstone benchmarking published in <i>Nature Biotechnology</i></li>
       <li><time>2025</time>SAHA atlas preprint posted on bioRxiv</li>
-      <li><time>2026</time>Release v1: 12.4 million cells across 10 organs, available on request</li>
+      <li><time>2026</time>Release v1: 12.4 million cells across 10 organs, available on request; v2-preview and pbmc-stamp follow at publication</li>
       <li class="next"><time>Next</time>Public release through AWS Open Data, more organs, and the SAHA Explorer browser</li>
     </ol>
   </div></section>
@@ -161,13 +161,19 @@
   <h1 class="tab-title" tabindex="-1">Data</h1>
   <div class="split">
     <div>
-      <p><b>Release v1</b>: 126 acquisitions, 12.4 million cells, 10 organs, as SpatialData (zarr v3) objects with
-        full-resolution morphology images, cell segmentation, annotated count and intensity matrices, donor-core
-        assignments and registered H&amp;E. CC-BY 4.0.</p>
+      <p><b>v1</b>: 126 acquisitions, 12.4 million cells, 115 donor cores from 86 donors, 10 organs, as SpatialData
+        (zarr v3) objects with full-resolution morphology images, cell segmentation, annotated count and intensity
+        matrices, donor-core assignments and registered H&amp;E. CC-BY 4.0.</p>
+      <p><b>v2-preview</b>: the prostate depth tier, 6 acquisitions and 1.7 million cells from 69 cores of 7 donors,
+        with whole-transcriptome RNA and 64-plex protein on the same section, registered H&amp;E and Xenium 5K on a
+        serial section. Available to reviewers now; public at publication.</p>
+      <p><b>pbmc-stamp</b>: PBMCs from 9 healthy donors profiled with CosMx whole-transcriptome STAMP, 36 spots and
+        3.2 million cells. Public at publication.</p>
+      <p class="muted">Together: 135 acquisitions, 17.3 million cells, 102 donors.</p>
       <p><a class="btn" href="/saha-data-access/gallery/">Object gallery</a>
          <a class="btn ghost" href="mailto:jip2007@med.cornell.edu,chm2042@med.cornell.edu?subject=SAHA%20data%20access%20request">Request data access</a></p>
       <p class="muted">Public download through the AWS Open Data Program and Zenodo opens at publication; until then,
-        request access and we will send instructions. A PBMC cohort is held back from this release and will be shared under controlled access once consent terms are in place.</p>
+        request access and we will send instructions.</p>
       <h3 style="margin-top:28px">Interactive browsers</h3>
       <div class="grid">
         <a class="card" href="https://saha.bioturing.com/talk2data/?version_id=saha"><h3>BioTuring Talk2Data</h3>
@@ -318,6 +324,7 @@ Subcellular-Resolution Reference Across Human Organs. bioRxiv (2025). doi:10.110
 <div class="page" id="news"><section><div class="wrap">
   <h1 class="tab-title" tabindex="-1">News</h1>
   <ul class="list">
+    <li>v2-preview (prostate depth tier) and pbmc-stamp announced<small>Nov 2026 · 17.3M cells and 102 donors across v1, v2-preview and pbmc-stamp</small></li>
     <li>SAHA release v1 data available on request<small>Oct 2026 · 126 acquisitions, 12.4M cells, 10 organs</small></li>
     <li>SAHA preprint posted on bioRxiv<small>Jun 2025 · <a href="https://doi.org/10.1101/2025.06.16.658716">read the preprint</a></small></li>
     <li>Bruker Spatial Biology to announce advances at AGBT 2025<small>Feb 2025</small></li>
@@ -364,7 +371,7 @@ Subcellular-Resolution Reference Across Human Organs. bioRxiv (2025). doi:10.110
   <h2>Frequently asked questions</h2>
   <details><summary>Is SAHA data free to use?</summary><p>Yes. Data are released under CC-BY 4.0 and code under MIT:
     reuse them for any purpose, with attribution.</p></details>
-  <details><summary>When will the data be publicly downloadable?</summary><p>Release v1 is available now on request.
+  <details><summary>When will the data be publicly downloadable?</summary><p>Release v1 is available now on request; v2-preview is available to reviewers.
     Public download through the AWS Open Data Program and Zenodo will open when the atlas paper is published. Until then,
     <a href="#data">request access</a>.</p></details>
   <details><summary>Can my institution contribute data?</summary><p>Yes. We welcome spatial omics data on human tissue.
